@@ -19,7 +19,7 @@ jobs:
         run: yarn
       - name: Create release PR or publish package
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v2.2.0
         with:
           publish: yarn release
           title: "feature(release): version packages"
